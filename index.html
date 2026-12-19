@@ -69,6 +69,63 @@ body{font-size:15px}
  .navlinks a{font-size:14px}
 }
 
+
+/* VectorWiz-inspired typography system — preserve the existing black/green palette */
+:root{--type-display:Inter,Arial,sans-serif;--type-body:Inter,Arial,sans-serif}
+body{font-family:var(--type-body);font-size:16px;letter-spacing:-.012em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,.brand,.display{font-family:var(--type-display);font-feature-settings:"ss01" on}
+.brand{font-size:15px;font-weight:800;letter-spacing:-.055em}
+.navlinks a{font-size:13px;font-weight:600;letter-spacing:-.01em}
+.eyebrow{font-size:11px;font-weight:750;letter-spacing:.14em}
+.hero h1{font-family:var(--type-display);font-size:clamp(54px,8vw,104px);font-weight:850;line-height:.98;letter-spacing:-.085em;margin:20px 0 24px}
+.hero p{font-size:16px;line-height:1.8;letter-spacing:-.018em;max-width:560px}
+.btn{font-size:12px;font-weight:750;letter-spacing:-.01em;padding:14px 21px}
+.metric strong{font-family:var(--type-display);font-size:22px;font-weight:800;letter-spacing:-.06em}
+.metric small{font-size:11px;line-height:1.5}
+.section-title{margin-bottom:48px}
+.section-title h2{font-family:var(--type-display);font-size:clamp(28px,3.6vw,42px);font-weight:800;line-height:1.12;letter-spacing:-.065em}
+.section-title p{font-size:14px;line-height:1.8;max-width:620px}
+.service h3{font-size:15px;font-weight:750;letter-spacing:-.04em}
+.service p{font-size:13px;line-height:1.8}
+.service a{font-size:12px;font-weight:700}
+.about-copy h2{font-family:var(--type-display);font-size:clamp(28px,3.5vw,42px);font-weight:800;line-height:1.18;letter-spacing:-.065em}
+.about-copy p{font-size:14px;line-height:1.9;letter-spacing:-.012em}
+.checklist span{font-size:13px}
+.years strong{font-family:var(--type-display);font-size:31px;font-weight:800;letter-spacing:-.06em}
+.years small{font-size:11px}
+.price h3{font-size:16px;font-weight:750;letter-spacing:-.04em}
+.price p,.price li{font-size:13px;line-height:1.75}
+.price .amount{font-family:var(--type-display);font-size:30px;font-weight:800;letter-spacing:-.06em}
+.price .amount small{font-size:11px}
+.project-info h3{font-size:14px;font-weight:750;letter-spacing:-.035em}
+.project-info p{font-size:12px;line-height:1.7}
+.project-info a{font-size:11px}
+.note{font-size:11px}
+.skill b{font-size:13px;font-weight:750}
+.skill small{font-size:11px}
+.process h3{font-size:14px;font-weight:750;letter-spacing:-.035em}
+.process p{font-size:12px;line-height:1.8}
+.quote h3{font-size:13px;font-weight:750}
+.quote p{font-size:12px;line-height:1.8}
+.blog-copy h3{font-size:14px;font-weight:750;letter-spacing:-.035em}
+.blog-copy p{font-size:12px;line-height:1.8}
+.contact-panel h3{font-size:16px;font-weight:750}
+.contact-panel p,.contact-panel li{font-size:12px;line-height:1.8}
+.contact-form input,.contact-form textarea{font-family:var(--type-body);font-size:13px}
+.footer-grid h3{font-size:14px;font-weight:750}
+.footer-grid p,.footer-grid a{font-size:12px;line-height:1.85}
+.copyright{font-size:11px}
+@media(max-width:650px){
+ .hero h1{font-size:clamp(48px,14vw,76px);line-height:1}
+ .hero p{font-size:15px;line-height:1.8}
+ .section-title h2{font-size:30px}
+ .section-title p{font-size:13px}
+ .service h3{font-size:14px}
+ .service p,.about-copy p,.price p,.price li{font-size:12px}
+ .process p,.quote p,.blog-copy p,.contact-panel p,.contact-panel li{font-size:12px}
+ .navlinks a{font-size:14px}
+}
+
 </style>
 </head>
 <body>
